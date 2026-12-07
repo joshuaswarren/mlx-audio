@@ -95,7 +95,6 @@
 - [@rudrankriyam](https://github.com/rudrankriyam)
 - [@ryancee](https://github.com/ryancee)
 - [@salmanmkc](https://github.com/salmanmkc)
-- [@sasan1200](https://github.com/sasan1200)
 - [@Saucken1945](https://github.com/Saucken1945)
 - [@senstella](https://github.com/senstella)
 - [@sergenes](https://github.com/sergenes)
